@@ -7,6 +7,10 @@
     <title>Document</title>
 </head>
 <body>
+    <form action="/logout" method="POST">
+        @csrf
+        <button class="btn btn-danger">Logout</button>
+    </form>
     <h2>Tabel Mahasiswa</h2>
     <br>
     <a href="{{ route('mahasiswa.create') }}">Tambah Data</a>

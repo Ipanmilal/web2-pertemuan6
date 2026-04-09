@@ -19,7 +19,8 @@ class DatabaseSeeder extends Seeder
 
         User::factory()->create([
             'name' => 'ipan',
-            'email' => 'Ipanmilal13',
+            'email' => 'ipansaepulmilal13@gmail.com',
+            'password' => 'Ipanmilal13'
         ]);
 
         // $this->call([
